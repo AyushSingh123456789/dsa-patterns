@@ -1,0 +1,12 @@
+Confusions/Mistakes:
+Problem1: Contain Duplicates(leetcode): 
+Mistake1: After my first submission I realized my mistake, I was using a for loop when I had declared the i and j variables
+as: (i,j = 0, 1) and hence inside the for loop: (for i in range(n-1)):), the i kept changing. So, I changed back to using a while loop:
+(While i < j and j <= len(nums) - 1:).
+
+Mistake2: After my second submission, I realized that I haven't thought about the case where the duplicates elements are consecutive inside the array
+but not in the index position 0 or 1, in that case my code was only incrementing j index value, while i index value was at 0 the whole iteration.
+So, to deal with that I first thought about incrementing i as well in the else case(i.e. where nums[i] != nums[j]), but then another problem that I
+had in mind that, if I keep incrementing i index value for every else condition, what if the 0th index element matches with second last element, 
+and similar many cases. So I thought more, and decided that sorting the array first might help in this matter. And I did just that, and the problem
+was then solved pretty easily.
