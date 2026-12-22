@@ -1,0 +1,7 @@
+Problem3: 2 Sum(leetcode)
+Solved using the standard 2 for loops with O(n^2) time complexity easily in the first approach.
+In the follow through approach to generate better time complexity, I tried the two pointers approach, and invested way too much time,
+later I verified after many failures, that it works only for a sorted array, which I had in my initial follow through approach, but then I
+thought later that it was too dumb, as I can't actually gain the correct index position ever.
+So, as I got to know that the two-pointers approach won't work and I have to use some hash-map method, which I haven't checked yet.
+So, I will try tomorrow after going through a brief introduction about it.
