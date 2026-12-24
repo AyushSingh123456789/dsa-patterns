@@ -1,10 +1,11 @@
 Problem 1: Concatenation of Array(neetcode): Easily done using list slicing => ans = nums[0:n] + nums[0:n] => return ans
+
 Problem 2. Contain Duplicates(neetcode): Redo done easily and successfully.
+
 Problem 3: Valid Anagram(neetcode): This was the problem I was unable to solve on Monday, Today I thought about it deeply for about 15mins,
 and I was approaching with the frequency dictionary (freq = {}) approach, which may have worked too, but the built-in method of 'freq.get[]' 
 was not allowed on the platform. So, after that I thought about declaring two frequency dictionaries, (freq={}, freq2= {}), 
-the necessary 'if m == n' clause check, as the else block would just return False. Here, m and n are len(s) and len(t) respectively. And instead of
-.get method, I used direct assignment of values using the standard if-else statements, i.e. increment the frequency of an element if it
+the necessary 'if m == n' clause check, as the else block would just return False. Here, m and n are len(s) and len(t) respectively. And instead of .get method, I used direct assignment of values using the standard if-else statements, i.e. increment the frequency of an element if it
 appears again in the freq dict, if not just assign its value as 1, similar method for both the dictionaries. Then at end just match the
 length of the values of both the freq and freq2, if they are same return True, else False. There was some error here, maybe I was just not
 returning False, but assigning to the 'isAnagram = False' or something. But as soon as a test case failed, I thought about 5 mins more,
@@ -14,3 +15,9 @@ and as every string contained lowercase values as per the question, I didn't had
 After this idea clicked, everything else was just quite simple, the only thing that I had to be careful about was the else condition where
 the s[i] != t[i], I can't just change the value of 'isAnagram = False', instead I have to just return False, as the values are all sorted, so
 everything must be at the same place in both of these strings.
+
+Problem 4: Right Rotate by k places(leetcode): Tried the brute force solution(i.e. using e = nums.pop() and nums.insert(0,e) for k1(k1 = k % n)
+times, but got the TLE error. The best python only solution is using list slicing in place(i.e. nums[:] = nums[n-k1: ] + nums[: n-k1]).
+The best solution without list slicing is: reverse the array 3 times(i.e. 1. elements at index n-k to n-1, 2. elements at index 
+0 to n-k-1, 3. whole list from index 0 to n-1). Time Complexity for both the second and third method remains O(n), while the first method has
+time complexity: O(k1 * n). Space Complexity remains O(1) for all the three methods.
