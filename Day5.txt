@@ -1,0 +1,4 @@
+Problem1: Move Zeroes at the end of the array: Easy ~20 minutes work, first thought was using list slicing, but it was failing to concatenate
+properly. Then when I opened to the online python compiler, to check if 'nums.remove(i)' returns the value or not, and it doesn't. From
+there it came to me that if I am removing the that zero value, instantly after that I can remove I can append that 0 to the end of the list
+using 'nums.append' method.
