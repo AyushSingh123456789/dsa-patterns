@@ -6,3 +6,4 @@ Imp Note: We couldn't have used the sorting technique with reverse=True here, ca
 
 Problem2: Union of 2 sorted arrays(GFG): Definitely missing something critical here, cause the straight forward, obvious approach of using 
 sort, set and list is not giving the desired result. Will try this later in the evening.
+Problems: Redid Valid Anagram, Contains duplicate, right rotation by k places(this caused a little problem, have to revise it a bit more).
