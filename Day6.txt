@@ -1,0 +1,5 @@
+Problem1: Move Zeroes(leetcode, redo): Using a while with initialized value, i = 0, i.e. 'while i < n', and for nums[i] == 0, we are starting a
+for loop from i+1 to n, i.e 'for j in range(i+1, n)'. And if nums[j] is a non-zero element, we just swap it with the nums[i] element.
+This method uses O(n) time complexity, and O(1) space complexity, while the prior remove() and append() method had O(n) time complexity, cause
+of the remove() method alone.
+Imp Note: We couldn't have used the sorting technique with reverse=True here, cause that would change the position of non-zero elements.
