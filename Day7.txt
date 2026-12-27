@@ -3,4 +3,14 @@ j += 1 I was doing in the if statement where c[i] == c[j], and that was failing 
 the else block only. After that .remove() method  was causing TLE error, so I used .pop(i) method, which uses the same O(n) complexity, but
 somehow it passed. After doing all this I saw, the tutor's approach, and he is not using list concatenation, then sorting, then this while
 loop approach, he's merging into a third list side by side comparing the both provided list's elements one by one.
-I'll try that approach myself later today.
+I'll try that approach later.
+
+Problem2: Move all zeroes to the end in an Array(GFG, leetcode(redo): The same approach I used the first time was given TLE error in GFG,
+so I thought and thought, and finally used gemini to suggest me a better approach w/o any code, it named 'two pointers'. 
+And then I jumped to the problem with this new, yet typical approach, and was able to solve it in the first go.
+And, I could actually see how this is fast, as we don't have to iterate again and again with the two for loops approach(O(n2)),
+while using 'While' loop reduces the time complexity to: O(n), while maintaining the O(1) space complexity.
+As my first approach ever to this problem was: remove() and append(), and then the tutor suggested a better double for loop approach
+with 1st for loop iterating over 0 to n, while second just iterating from i+1 to n, when arr[i] == 0. So, I had never thought 
+about this two pointers approach, but once I saw the 'two pointers', it instantly clicked, how it is so much better, and honestly
+quite natural too.
