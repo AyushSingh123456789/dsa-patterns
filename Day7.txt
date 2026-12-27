@@ -1,0 +1,6 @@
+Problem1: Union of 2 Sorted Arrays w/o duplicates(GFG): Dry ran the while loop from the initial solution, and I caught the extra i += 1 and
+j += 1 I was doing in the if statement where c[i] == c[j], and that was failing the test case, so I removed that, and just left that inside
+the else block only. After that .remove() method  was causing TLE error, so I used .pop(i) method, which uses the same O(n) complexity, but
+somehow it passed. After doing all this I saw, the tutor's approach, and he is not using list concatenation, then sorting, then this while
+loop approach, he's merging into a third list side by side comparing the both provided list's elements one by one.
+I'll try that approach myself later today.
