@@ -1,0 +1,5 @@
+Problem1: Contain Duplicates(Redo): Easy redo using the standard sorting to 2 pointers method with while loops.
+Problem2: Valid Anagram(Redo): Easy redo again with standard string sorting using s= ''.join(sorted(s)) and t = ''.join(sorted(t))
+, 2 pointers and while loop.
+Problem3: Contain DuplicatesII(leetcode): Attempted this problem with the standard contain duplicates approach along with the extra condition
+that it had, but somehow that doesn't work. Maybe have to look about this later tomorrow with complete focus.
