@@ -1,0 +1,12 @@
+Problem1: Merge Sorted Array(Leetcode): Similar to a problem that I did on GFG, which was union of 2 sorted arrays with no duplicates allowed,
+but here duplicates were allowed, so not quite the same problem, but definitely an easier version of it. The approach was standard when it
+came to merging, i.e. list concatenation. But the twist here was, the length of list nums1 was m + n, where only first m elements where 
+allowed to merge with the n elements of nums2. So, here was a slight change and hence I used nums1[:] = nums1[:m] + nums2[::]. 
+Also, the merging was required in place inside nums1 list by the question statement itself. Then at last just: nums1.sort()
+So, at the end quite an easy problem.
+
+Problem2: Move zeroes to the end(online compiler, redo): At the very first short attempt I was unable to figure out the 2 pointers approach 
+I learnt about recently for some reason in the test case where nums[i] == 0 and nums[j] == 0, I was limited to i+=1 and j+=1 thought, which 
+was clearly not working. So I gave up on that idea quickly, and went for the accuracy over speed with the approach I had crystal clear right
+now, and that was the double for loop approach: for i in range(n) and for j in range(i+1, n) and got the correct answer.
+Finally I checked with the optimal solution, and it was just j+= 1 for the condition that I gave up on and jumped to the next approach.
