@@ -1,0 +1,4 @@
+First LeetCode Contest Ever(9:00 PM to 10:30 PM, missed it last Sunday): I did the 1st question(planning/understanding/implementation as code) in around 35 minutes of time.
+Then I got stuck on the 2nd medium level problem after passing around 60 max test cases out of about 300 for the rest of the time left.
+The condition for this stuck was the multiple occurrence condition of elements in the strings.
+Hence, completely missed the 3rd medium level and 4th hard level problems.
